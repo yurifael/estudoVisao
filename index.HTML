@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guia científico e acessível sobre fotorreceptores, espectro de cores e como os animais enxergam o mundo.">
+    <title>Visão dos Animais & Acessibilidade Visual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Barra de Acessibilidade Fixa -->
+    <nav class="barra-acessibilidade" aria-label="Ferramentas de Acessibilidade">
+        <div class="container nav-content">
+            <span class="acessibilidade-titulo">♿ Ferramentas de Acessibilidade:</span>
+            <div class="botoes-acessibilidade">
+                <button id="btnDiminuir-texto" aria-label="Diminuir tamanho da fonte (A-)">A-</button>
+                <button id="btnReset-texto" aria-label="Restaurar tamanho da fonte original (A)">A</button>
+                <button id="btnAumentar-texto" aria-label="Aumentar tamanho da fonte (A+)">A+</button>
+                <button id="btn-contraste" aria-pressed="false" aria-label="Alternar modo de alto contraste">
+                    <span class="icon-contrast" aria-hidden="true">🌓</span> Alto Contraste
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cabeçalho Principal -->
+    <header class="header">
+        <div class="container">
+            <span class="badge-tag">Biologia & Ótica Acessível</span>
+            <h1>Como os Animais Enxergam o Mundo?</h1>
+            <p class="subtitle">Uma análise prática sobre fotorreceptores, percepção de frequência luminosa e daltonismo.</p>
+        </div>
+    </header>
+
+    <main id="conteudo-principal" class="container">
+
+        <!-- Seção 1: Fotorreceptores -->
+        <section class="card" aria-labelledby="sec-fotorreceptores">
+            <h2 id="sec-fotorreceptores">1. Fotorreceptores: Cones e Bastonetes</h2>
+            <p>A visão de qualquer espécie depende da anatomia de sua retina. O olho converte ondas eletromagnéticas em impulsos elétricos interpretados pelo cérebro através de duas células fotorreceptoras:</p>
+            
+            <ul class="info-list">
+                <li>
+                    <strong>Bastonetes (Visão Noturna e Detecção de Movimento):</strong>
+                    <span>Extremamente sensíveis à luz de baixa intensidade. Predominam em caçadores noturnos como felinos e corujas.</span>
+                </li>
+                <li>
+                    <strong>Cones (Visão de Cores e Definição de Imagem):</strong>
+                    <span>Operam sob luz abundante. A diversidade funcional dos cones determina a quantidade de frequências de cores registradas.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Seção 2: Classificação das Espécies -->
+        <section class="card" aria-labelledby="sec-categorias">
+            <h2 id="sec-categorias">2. Classificação Visual por Espécie</h2>
+            <p>Uso de cartões informativos com rótulos semânticos e identificadores visuais para garantir máxima legibilidade:</p>
+
+            <div class="grid-cards">
+                
+                <article class="grid-item">
+                    <div class="item-header">
+                        <span class="icon-label" aria-hidden="true">🐶</span>
+                        <h3>Dicromatas</h3>
+                    </div>
+                    <span class="badge badge-dicromata">2 Tipos de Cones</span>
+                    <p><strong>Exemplos:</strong> Cães, gatos e equinos.</p>
+                    <p>Percebem tons de azul e amarelo. Tons avermelhados e esverdeados são interpretados como variações de cinza ou castanho.</p>
+                </article>
+
+                <article class="grid-item">
+                    <div class="item-header">
+                        <span class="icon-label" aria-hidden="true">👤</span>
+                        <h3>Tricromatas</h3>
+                    </div>
+                    <span class="badge badge-tricromata">3 Tipos de Cones</span>
+                    <p><strong>Exemplos:</strong> Humanos e primatas.</p>
+                    <p>Processam o espectro do Azul, Verde e Vermelho (RGB), gerando combinações de milhões de nuances cromáticas.</p>
+                </article>
+
+                <article class="grid-item">
+                    <div class="item-header">
+                        <span class="icon-label" aria-hidden="true">🦅</span>
+                        <h3>Tetracromatas</h3>
+                    </div>
+                    <span class="badge badge-tetracromata">4 Tipos de Cones</span>
+                    <p><strong>Exemplos:</strong> Aves, répteis e peixes.</p>
+                    <p>Enxergam a <strong>luz ultravioleta (UV)</strong>, permitindo rastrear trajetos, frutos maduros e parceiros.</p>
+                </article>
+
+                <article class="grid-item">
+                    <div class="item-header">
+                        <span class="icon-label" aria-hidden="true">🦐</span>
+                        <h3>Hiperespectral</h3>
+                    </div>
+                    <span class="badge badge-hiperespectral">12-16 Tipos de Cones</span>
+                    <p><strong>Exemplo:</strong> Tamarutaca (Lagosta-boxeadora).</p>
+                    <p>Mecanismo visual hiperespectral capaz de detectar luz polarizada e múltiplas faixas de radiação UV simultaneamente.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Seção 3: Tabela Comparativa -->
+        <section class="card" aria-labelledby="sec-tabela">
+            <h2 id="sec-tabela">3. Tabela Comparativa de Capacidades Visuais</h2>
+            <p>Estruturada com alto contraste e marcação semântica para leitores de tela conforme as normas WCAG 2.1 AA.</p>
+
+            <div class="table-container">
+                <table>
+                    <caption>Propriedades de visão comparadas entre diferentes grupos taxonômicos</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Grupo Animal</th>
+                            <th scope="col">Espectro de Cores</th>
+                            <th scope="col">Visão Noturna</th>
+                            <th scope="col">Capta Ultravioleta (UV)?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Mamíferos Não-Primatas</th>
+                            <td>Azul e Amarelo (Dicromática)</td>
+                            <td><span class="status status-high">✔ Excelente</span></td>
+                            <td><span class="status status-no">✖ Não</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Humanos (Tricromatas)</th>
+                            <td>Azul, Verde e Vermelho</td>
+                            <td><span class="status status-medium">⚠️ Moderada</span></td>
+                            <td><span class="status status-no">✖ Não</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Aves de Rapina</th>
+                            <td>Ampliada + Ultravioleta</td>
+                            <td><span class="status status-medium">⚠️ Moderada</span></td>
+                            <td><span class="status status-yes">✔ Sim</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Insetos Polinizadores</th>
+                            <td>Azul, Verde e Ultravioleta</td>
+                            <td><span class="status status-low">✖ Baixa</span></td>
+                            <td><span class="status status-yes">✔ Sim</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Seção 4: Conexão com Daltonismo -->
+        <section class="card highlight-card" aria-labelledby="sec-referencias">
+            <h2 id="sec-referencias">4. Paralelo com o Daltonismo Humano</h2>
+            <p>A experiência visual de mamíferos dicromatas (como cães) equivale de forma aproximada ao quadro de seres humanos com <strong>deuteranopia ou protanopia</strong> (alteração na sensibilidade dos cones vermelhos ou verdes).</p>
+            <p>Para aprender mais sobre como desenvolver interfaces inclusivas, consulte os parâmetros da <a href="https://www.w3.org/TR/WCAG21/" target="_blank" rel="noopener noreferrer">Diretriz de Acessibilidade Web WCAG 2.1 (link externo)</a>.</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Visão dos Animais — Plataforma Educativa sobre Biologia e Acessibilidade Visual.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
